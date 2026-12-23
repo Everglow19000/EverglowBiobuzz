@@ -23,7 +23,8 @@ public class TrainingMode extends LinearOpMode {
 
             if (right) {
                 // Slow mode
-                mecanumDrive.setDrivePowers(new PoseVelocity2d(
+                mecanumDrive.setDrivePowers(new
+                        PoseVelocity2d(
                         new Vector2d(-gamepad1.left_stick_y * 0.4, -gamepad1.left_stick_x * 0.4),
                         -gamepad1.right_stick_x * 0.4));
             } else if (left) {
