@@ -1,5 +1,9 @@
 package org.firstinspires.ftc.teamcode.subsystems;
 
+import androidx.annotation.NonNull;
+
+import com.acmerobotics.dashboard.telemetry.TelemetryPacket;
+import com.acmerobotics.roadrunner.Action;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.seattlesolvers.solverslib.hardware.motors.Motor;
 import com.seattlesolvers.solverslib.hardware.motors.MotorEx;
@@ -25,6 +29,18 @@ public class Shooter {
         double rpmSpeed = motor.getVelocity() * motor.getMaxRPM();
         return rpmSpeed;
     }
+//    public class WaitUntilShooterSpinupAction implements Action {
+//        private
+//        WaitUntilShooterSpinupAction() {
+//        }
+//
+//        @Override
+//        public boolean run(@NonNull TelemetryPacket telemetryPacket) {
+//            //CHANGE THIS TO HAVE NOTHING IN ISATSPEED WHEN YOU HAVE THE UPDATES FROM SHOOTER
+//            return !isAtSpeed();
+//        }
+//
+//    }
 
 
 
