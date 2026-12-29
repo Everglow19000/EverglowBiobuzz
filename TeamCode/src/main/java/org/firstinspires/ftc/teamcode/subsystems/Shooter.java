@@ -9,7 +9,7 @@ import org.firstinspires.ftc.teamcode.everglow_library.Subsystem;
 
 public class Shooter implements Subsystem {
     public MotorEx motor;
-    public PIDController controller = new PIDController(0.03, 0.001, 0.01);
+    public PIDController controller = new PIDController(0.03, 0.001, 0.015);
     public double wantedSpeedTicksPerSec = 0;
     public Shooter(MotorEx motor){
         this.motor = motor;
@@ -33,7 +33,12 @@ public class Shooter implements Subsystem {
 
     @Override
     public void update(int iterationCount) {
-        motor.set(-controller.calculate(wantedSpeedTicksPerSec, getSpeedTicksPerSecond()));
+        if (wantedSpeedTicksPerSec == 0) {
+            motor.set(0);
+        }
+        else {
+            motor.set(-controller.calculate(wantedSpeedTicksPerSec, getSpeedTicksPerSecond()));
+        }
     }
 
     @Override
