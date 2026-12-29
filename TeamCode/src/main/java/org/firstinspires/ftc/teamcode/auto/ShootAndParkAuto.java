@@ -21,7 +21,6 @@ public class ShootAndParkAuto extends LinearOpMode {
         Pose2d pose = new Pose2d(-60, 15, 0);
         MecanumDrive mecanumDrive = new MecanumDrive(hardwareMap, pose);
        //THE ROBOT CLASS IS INCOMPLETE HERE. GET IT FROM THE SHOOT BRANCH AND PUT hardwaremap IN THE ROBOT PARAMETERS
-        Robot robot = new Robot();
 
 
         waitForStart();
