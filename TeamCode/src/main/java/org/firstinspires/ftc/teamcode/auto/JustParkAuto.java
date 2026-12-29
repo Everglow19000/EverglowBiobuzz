@@ -8,7 +8,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 
 import org.firstinspires.ftc.teamcode.MecanumDrive;
 
-@Autonomous(name="Park Auto High")
+@Autonomous(name="Park Auto Low")
 public class JustParkAuto extends LinearOpMode {
     @Override
 
