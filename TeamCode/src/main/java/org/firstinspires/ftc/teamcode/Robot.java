@@ -17,7 +17,7 @@ import org.firstinspires.ftc.teamcode.subsystems.Shooter;
 
 @Config
 public class Robot extends RobotBase {
-    public static double shooterSpeed = -   700;
+    public static double shooterSpeed = -1150;
     boolean shooterWorking = false;
     //The motor that does the shoot shoot
     public Shooter shooter;
@@ -85,7 +85,7 @@ public class Robot extends RobotBase {
         updateSubsystems();
     }
 
-    public Action shoot(){
-        return null;
-    }
+//    public Action shoot(){
+//        return null;
+//    }
 }

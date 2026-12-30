@@ -19,6 +19,10 @@ public class DriverOpMode extends LinearOpMode {
         while (opModeIsActive()) {
             robot.calculateDrivePowers(gamepad1);
 
+            if (Math.abs(robot.shooter.wantedSpeedTicksPerSec - robot.shooter.getSpeedTicksPerSecond()) < 100 && robot.shooter.getSpeedTicksPerSecond() > 100) {
+                gamepad1.rumble(1, 1, 50);
+            }
+
             if (gamepad1.rightBumperWasPressed()) {
                 robot.toggleIntake();
             }
